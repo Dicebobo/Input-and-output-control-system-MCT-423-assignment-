@@ -18,5 +18,6 @@ When the push button is released, the input becomes HIGH, and the LED turns OFF.
 The practical was also implemented using an ESP32 development board. The LED, resistor and push button were connected to the ESP32's GPIO pins. The same basic control principle was applied to demonstrate how an ESP32 can perform digital input and output operations.
 5. Simulation and Testing
 The circuits were simulated using Wokwi. The push button was pressed and released during simulation to observe the LED's response. The simulations demonstrated the expected operation of the circuits.
+
 Conclusion
 The practical provided an understanding of digital input and output operations in microcontrollers. It demonstrated how a push button can be used as an input device to control an LED as an output device. It also introduced the use of Arduino Uno and ESP32 boards, GPIO pins, internal pull-up resistors, and basic embedded C++ programming.
