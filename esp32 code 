@@ -1,0 +1,21 @@
+const int led = 14;
+const int pbtn = 18;
+
+void setup() {
+    pinMode(led, OUTPUT);
+    pinMode(pbtn, INPUT_PULLUP);
+    digitalWrite(led, LOW);
+}
+
+void loop() {
+    int pbtn_state = digitalRead(pbtn);
+
+    if (pbtn_state == LOW)
+    {
+        digitalWrite(led, HIGH);
+    }
+    else
+    {
+        digitalWrite(led, LOW);
+    }
+}
